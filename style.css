@@ -1,0 +1,215 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #073b75;
+    color: white;
+    padding: 20px 5%;
+    text-align: center;
+}
+
+header span {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Navigation Bar */
+nav {
+    background: #052b55;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    font-size: 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #f0a500;
+    color: #052b55;
+}
+
+/* Main Section */
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+/* Main Heading */
+.heading {
+    text-align: center;
+    color: #073b75;
+    font-size: 32px;
+    margin-bottom: 30px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #f0a500;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-left: 5px solid #073b75;
+}
+
+.card h2 {
+    color: #073b75;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin: 10px 0;
+}
+
+.card a {
+    color: #0878c9;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+.small {
+    color: #777;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* Form Headings */
+main h2 {
+    color: #073b75;
+    margin: 25px 0 15px;
+}
+
+/* Forms */
+form {
+    background: white;
+    padding: 28px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+/* Labels */
+label {
+    display: inline-block;
+    font-weight: 600;
+    margin: 10px 0 6px;
+    color: #333;
+}
+
+/* Text Inputs */
+input:not([type="radio"]),
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccd5e0;
+    border-radius: 6px;
+    font-size: 15px;
+    background: #fafcff;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #0878c9;
+    box-shadow: 0 0 5px rgba(8,120,201,0.25);
+}
+
+/* Radio Buttons */
+input[type="radio"] {
+    margin: 10px 5px 10px 12px;
+    accent-color: #073b75;
+}
+
+/* Buttons */
+button {
+    background: #073b75;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f0a500;
+    color: #052b55;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+    background: #052b55;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+footer strong {
+    font-size: 18px;
+}
+
+footer small {
+    display: block;
+    margin-top: 8px;
+    color: #dce7f5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    main {
+        width: 92%;
+    }
+
+    .heading {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    form {
+        padding: 18px;
+    }
+}
